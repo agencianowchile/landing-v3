@@ -1,0 +1,227 @@
+ANÁLISIS Y GUIÓN RESUMIDO DEL VIDEO DE CRIVER
+================================================
+
+Nota de alcance
+--------------
+Este documento no es una transcripción literal palabra por palabra. El video está
+embebido desde Wistia y no expone una pista pública de subtítulos/transcripción.
+El contenido siguiente reconstruye su estructura narrativa, sus mensajes visibles,
+la propuesta comercial y un guion parafraseado que puede usarse como base para una
+marca propia.
+
+
+1. OBJETIVO DEL VIDEO
+---------------------
+Presentar el problema de los leads de baja calidad, mostrar evidencia de resultados
+y posicionar una metodología de Meta Ads como un sistema para generar leads
+calificados de forma predecible.
+
+La promesa central es:
+
+  Convertir campañas de anuncios en un sistema de adquisición de clientes,
+  reduciendo la operación manual y mejorando la calidad de las oportunidades.
+
+
+2. ESTRUCTURA NARRATIVA
+-----------------------
+
+ESCENA 1 — EL PROBLEMA
+Duración estimada: apertura / primer bloque
+
+Función: captar atención y crear identificación con el dolor del cliente.
+
+Mensajes visibles:
+  - “¿El problema?”
+  - Leads descalificados.
+  - Ingresos inestables.
+  - Demasiado trabajo operativo: guiones, edición, campañas y seguimiento.
+
+Guion parafraseado:
+  El problema no es simplemente invertir más dinero en publicidad. El problema
+  aparece cuando llegan contactos que no tienen intención real de comprar, mientras
+  el negocio sigue gastando tiempo y presupuesto en campañas que no entregan una
+  señal clara de crecimiento.
+
+
+ESCENA 2 — CAMBIO DE ENFOQUE
+Duración estimada: transición entre problema y solución
+
+Función: introducir la idea de metodología.
+
+Mensajes clave:
+  - No depender de métricas que suben y bajan.
+  - Dejar de improvisar anuncios.
+  - Crear un sistema que filtre y califique las oportunidades.
+
+Guion parafraseado:
+  Para salir de ese ciclo hace falta un proceso repetible: entender el negocio,
+  identificar qué mensaje atrae al cliente correcto y optimizar las campañas con
+  datos reales. La meta no es conseguir más clics, sino generar conversaciones con
+  personas que sí encajan con la oferta.
+
+
+ESCENA 3 — LA METODOLOGÍA
+Duración estimada: bloque central
+
+Función: explicar el mecanismo de trabajo.
+
+Pilar 1: Investigación y análisis
+  Se revisa el histórico de Meta Ads, la oferta, el embudo y el posicionamiento
+  frente a la competencia. El objetivo es encontrar los cuellos de botella antes
+  de aumentar el presupuesto.
+
+Pilar 2: Testeo de creativos
+  Se desarrollan ideas, guiones y piezas publicitarias y se prueban de forma
+  constante. El aprendizaje de cada anuncio permite separar los mensajes que
+  generan atención de los que realmente generan oportunidades comerciales.
+
+Pilar 3: Estrategia y optimización
+  Se priorizan los anuncios que atraen mejores prospectos, se ajustan las campañas
+  y se escala gradualmente lo que demuestra resultados.
+
+Guion parafraseado:
+  La metodología combina investigación, producción creativa y optimización. Primero
+  se entiende el negocio; después se crean y prueban distintos ángulos de anuncio;
+  finalmente se concentra el presupuesto en los mensajes que atraen mejores leads.
+  Así la campaña evoluciona con evidencia, no con suposiciones.
+
+
+ESCENA 4 — CASOS DE ÉXITO
+Duración estimada: bloque de prueba social
+
+Función: demostrar que el sistema se ha aplicado a distintos modelos de negocio.
+
+Elementos visibles en el video:
+  - “Casos de éxito”.
+  - Tom Parraguez: costo por agenda cercano a 20 USD.
+  - Paula Larenas: aproximadamente 5K en cursos vendidos.
+  - Lanzamientos: cifras de seis dígitos asociadas a ingresos y ventas.
+
+Guion parafraseado:
+  Los resultados no dependen de una sola industria. El mismo enfoque puede aplicarse
+  a servicios, cursos, mentorías y lanzamientos. En cada caso se mide la calidad de
+  las oportunidades, el costo de adquisición y la capacidad del negocio para
+  convertir esas conversaciones en ventas.
+
+Importante:
+  Las cifras anteriores se anotan como referencias visuales del video. Antes de
+  utilizarlas comercialmente, conviene validarlas con datos y autorizaciones de
+  cada cliente.
+
+
+ESCENA 5 — CIERRE Y LLAMADO A LA ACCIÓN
+Duración estimada: cierre
+
+Función: convertir el interés en una acción concreta.
+
+CTA identificado en la página:
+  - Asesoría gratuita.
+  - Quiero Leads calificados.
+  - Quiero saber más.
+  - Solo para negocios con VSL Funnel.
+
+Guion parafraseado:
+  Si ya tienes una oferta validada y quieres dejar de depender de campañas
+  impredecibles, agenda una asesoría. Revisaremos tu situación actual y veremos si
+  existe una oportunidad real para construir un sistema de leads calificados.
+
+
+3. GUION COMPLETO REESCRITO PARA VOZ EN OFF
+--------------------------------------------
+
+[HOOK]
+¿Estás invirtiendo en anuncios pero la mayoría de los contactos no tiene el perfil
+que necesitas? ¿Tus métricas cambian cada semana y todavía dependes de hacer todo
+manualmente?
+
+[DOLOR]
+Cuando llegan leads descalificados, el problema no termina en la campaña. También
+se pierde tiempo en llamadas que no avanzan, seguimientos que no responden y
+decisiones basadas en datos poco confiables.
+
+[NUEVO ENFOQUE]
+La solución es construir un sistema que atraiga, filtre y priorice a las personas
+con mayor probabilidad de convertirse en clientes.
+
+[METODOLOGÍA]
+Comenzamos investigando tu negocio, tu oferta, tus campañas anteriores y tu
+competencia. Con esa información identificamos qué está bloqueando el crecimiento.
+
+Después desarrollamos y testeamos distintos conceptos creativos: anuncios,
+guiones, ángulos y mensajes diseñados para hablarle al cliente correcto.
+
+Finalmente optimizamos las campañas con base en la calidad de los leads y no solo
+en el volumen de clics. Escalamos lo que funciona y eliminamos lo que consume
+presupuesto sin generar oportunidades reales.
+
+[PRUEBA SOCIAL]
+Este proceso puede aplicarse a mentorías, servicios, cursos y lanzamientos. Los
+casos mostrados en pantalla representan distintos escenarios donde el objetivo fue
+mejorar la adquisición y convertir la publicidad en una fuente más predecible de
+ventas.
+
+[CIERRE]
+Si tienes una oferta validada y quieres conseguir mejores oportunidades comerciales,
+agenda una asesoría gratuita. Revisaremos tu embudo, tus anuncios y el potencial de
+tu negocio para generar leads calificados.
+
+[CTA]
+Haz clic y descubre si esta metodología puede adaptarse a tu negocio.
+
+
+4. ANÁLISIS DE MARKETING
+------------------------
+
+Audiencia:
+  Coaches, consultores, agencias, infoproductores y negocios con ofertas de ticket
+  alto, cursos, servicios o lanzamientos.
+
+Dolor principal:
+  Leads de baja calidad y falta de previsibilidad en las campañas.
+
+Mecanismo único:
+  Un sistema de alto volumen de leads basado en investigación, testing creativo y
+  optimización continua.
+
+Prueba:
+  Casos de éxito con métricas concretas y nombres de clientes.
+
+Conversión:
+  CTA de baja fricción: una asesoría gratuita.
+
+Fortalezas:
+  - El video comienza con un dolor fácil de reconocer.
+  - La explicación se apoya en tres pilares simples.
+  - Las cifras hacen tangible la promesa.
+  - El CTA está orientado a una conversación, no a una compra inmediata.
+
+Riesgos a corregir para una marca propia:
+  - Validar cada cifra antes de publicarla.
+  - Explicar qué significa “lead calificado” para evitar expectativas ambiguas.
+  - Incluir condiciones, plazo, inversión mínima y tipo de oferta recomendado.
+  - Separar resultados de clientes de promesas garantizadas.
+
+
+5. PLANTILLA EDITABLE PARA TU MARCA
+-----------------------------------
+
+Problema:
+  “Estás recibiendo [tipo de lead] y eso está provocando [consecuencia].”
+
+Promesa:
+  “Te ayudamos a construir un sistema para [resultado específico] en [plazo
+  realista], sin [tarea que el cliente quiere evitar].”
+
+Metodología:
+  1. Analizamos [campañas / oferta / mercado].
+  2. Creamos y testeamos [creativos / mensajes / ofertas].
+  3. Optimizamos según [calidad del lead / ventas / margen].
+
+Prueba social:
+  “[Cliente] consiguió [resultado verificable] con [inversión o contexto].”
+
+CTA:
+  “Agenda [tipo de llamada] y descubre si [método] aplica a tu negocio.”
+
+
+FIN DEL DOCUMENTO
